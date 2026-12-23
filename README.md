@@ -1,6 +1,6 @@
 # Project Dashboard & Portfolio
 
-Welcome to my central hub for data science and statistical analysis projects. As a Data Scientist in Human Behavior, I apply my skills to a broad range of interests. This repository serves as an index for my work, ranging  across a multitude of different disciplines. For Hiring Managers looking to review my work, I reccommend "View PDF".
+Welcome to my central hub for data science and statistical analysis projects. As a Data Scientist in Human Behavior, I apply my skills to a broad range of interests. This repository serves as an index for my work, ranging  across a multitude of different disciplines. For Hiring Managers looking to review my work, I recommend "View PDF".
 
 ---
 
@@ -37,3 +37,4 @@ Feel free to reach out for questions.
 
 *   **GitHub:** [AndersVV](https://github.com/AndersVV)
 *   **Email:** 123_avvillwo@gmail.com_456
+*   **LinkedIn:** 123_https://www.linkedin.com/in/anders-villwock/_456
