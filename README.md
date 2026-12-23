@@ -20,11 +20,6 @@ An Anova Pre-test Post-test study on the effects of Activity-Based Workplace imp
 *   **Notebook** [View Analysis](https://github.com/AndersVV/activity-workplace-anova/blob/main/activity_workplace_anova.qmd)
 *   **Paper** [View PDF](https://github.com/AndersVV/AV-projects-and-portfolio/blob/main/Workplace%20Activity%20Paper%20Villwock.pdf)
 
-### 3. Wine Quality PCA
-A study on the UCI Wine Quality dataset focusing on feature selection and loadings.
-*   **Key Concepts:** Principal Component Analysis (PCA), Dimensionality Reduction, Data Visualization.
-*   **Repo:** [Link to Repository](https://github.com/AndersVV/wine_quality_features)
-*   **Notebook:** [View Analysis](https://github.com/AndersVV/wine_quality_features/blob/main/wine_ml_report.qmd)
 ---
 
 ## Tech Stack
